@@ -51,6 +51,7 @@
                     <li hidden><a href="{% url 'reports' %}">Reports</a></li>
                     <li><a href="{% url 'account' %}">Account</a></li>
                     <li><a href="{% url 'account_logout' %}">Logout</a></li>
+                    <li><a href="{% url 'checkout' %}">Donate</a></li>
                 </ul>
             </nav>
         {% else %}
@@ -58,6 +59,7 @@
                 <ul>
                     <li><a href="{% url 'account_login' %}">Login</a></li>
                     <li><a href="{% url 'account_signup' %}">Sign Up</a></li>
+                    <li><a href="{% url 'checkout' %}">Donate</a></li>
                 </ul>
             </nav>
         {% endif %}
