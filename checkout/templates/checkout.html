@@ -1,16 +1,41 @@
 {% extends "base.html" %}
 
 {% block content %}
-<h1> Subscription to Budget Planner</h1>
+<h1 class="text-center"> Donations to our development team</h1>
 
-<script async
-  src="https://js.stripe.com/v3/buy-button.js">
-</script>
+<!-- Stripe Donate links -->
+<div class="d-flex justify-content-center gap-3 mt-5">
+  <!-- £1 Donate link -->
+  <script async
+    src="https://js.stripe.com/v3/buy-button.js">
+  </script>
 
-<stripe-buy-button
-  buy-button-id="buy_btn_1UhwSEC3UsBGFTHIIJxwRFNe"
-  publishable-key="pk_test_51UCga1C3UsBGFTHIylQUTnJAJzyENFpFJrIaCF23nNQawWplwIiKZTPgMiz0zPCgyjEiC4fnbcfps0FUypghvb9g00w96ZAhNY"
->
-</stripe-buy-button>
+  <stripe-buy-button
+    buy-button-id="buy_btn_1Uhy3uC3UsBGFTHIN0cDtSqC"
+    publishable-key="pk_test_51UCga1C3UsBGFTHIylQUTnJAJzyENFpFJrIaCF23nNQawWplwIiKZTPgMiz0zPCgyjEiC4fnbcfps0FUypghvb9g00w96ZAhNY"
+  >
+  </stripe-buy-button>
 
+  <!-- £5 Donate link -->
+  <script async
+    src="https://js.stripe.com/v3/buy-button.js">
+  </script>
+
+  <stripe-buy-button
+    buy-button-id="buy_btn_1Uhy9ZC3UsBGFTHIpmgtRwAl"
+    publishable-key="pk_test_51UCga1C3UsBGFTHIylQUTnJAJzyENFpFJrIaCF23nNQawWplwIiKZTPgMiz0zPCgyjEiC4fnbcfps0FUypghvb9g00w96ZAhNY"
+  >
+  </stripe-buy-button>
+
+  <!-- £10 Donate link -->
+  <script async
+    src="https://js.stripe.com/v3/buy-button.js">
+  </script>
+
+  <stripe-buy-button
+    buy-button-id="buy_btn_1UhyB0C3UsBGFTHIJuXOXdlQ"
+    publishable-key="pk_test_51UCga1C3UsBGFTHIylQUTnJAJzyENFpFJrIaCF23nNQawWplwIiKZTPgMiz0zPCgyjEiC4fnbcfps0FUypghvb9g00w96ZAhNY"
+  >
+  </stripe-buy-button>
+</div>
 {% endblock %}
