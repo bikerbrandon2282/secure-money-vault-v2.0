@@ -27,7 +27,7 @@ def budget_overview(request):
     This is a Function to render the budget_overview page,
     However this has not currently been implemented and will render a basic 404 page.
     '''
-    return render (request, '404.html') # Eventually renders to budget_overview.html
+    return render (request, 'budget_overview.html')
 
 
 def reports(request):

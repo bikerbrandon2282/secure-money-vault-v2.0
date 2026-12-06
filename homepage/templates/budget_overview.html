@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="budget-overview" aria-labelledby="budget-title">
+    <div class="budget-heading">
+        <h2 id="budget-title">Budget Overview</h2>
+        <p>A clear view of your income, spending, and monthly limits.</p>
+    </div>
+
+    <section class="budget-summary" aria-label="Budget summary">
+        <article class="budget-card budget-summary-card">
+            <h3 class="budget-label">Monthly Income</h3>
+            <div class="budget-amount-row">
+                <span class="budget-amount">$8,500</span>
+                <span class="budget-trend budget-trend-good">+4.2%</span>
+            </div>
+        </article>
+
+        <article class="budget-card budget-summary-card">
+            <h3 class="budget-label">Monthly Expenses</h3>
+            <div class="budget-amount-row">
+                <span class="budget-amount">$5,230</span>
+                <span class="budget-trend budget-trend-warning">+1.8%</span>
+            </div>
+        </article>
+
+        <article class="budget-card budget-summary-card">
+            <h3 class="budget-label">Remaining Budget</h3>
+            <div class="budget-amount-row">
+                <span class="budget-amount">$3,270</span>
+                <span class="budget-trend budget-trend-good">38.5%</span>
+            </div>
+        </article>
+    </section>
+
+    <section class="budget-content" aria-label="Spending and budget categories">
+        <article class="budget-card budget-spending-card">
+            <div class="budget-card-header">
+                <h3 class="budget-card-title">Spending Overview</h3>
+                <select class="budget-period-select" aria-label="Chart period">
+                    <option>Last 6 months</option>
+                    <option>Last 12 months</option>
+                </select>
+            </div>
+
+            <div class="budget-chart" role="img" aria-label="Monthly spending from January to June">
+                <div class="budget-bar-column"><div class="budget-bar" style="height: 68%"></div><span class="budget-bar-label">Jan</span></div>
+                <div class="budget-bar-column"><div class="budget-bar" style="height: 82%"></div><span class="budget-bar-label">Feb</span></div>
+                <div class="budget-bar-column"><div class="budget-bar" style="height: 57%"></div><span class="budget-bar-label">Mar</span></div>
+                <div class="budget-bar-column"><div class="budget-bar" style="height: 74%"></div><span class="budget-bar-label">Apr</span></div>
+                <div class="budget-bar-column"><div class="budget-bar" style="height: 91%"></div><span class="budget-bar-label">May</span></div>
+                <div class="budget-bar-column"><div class="budget-bar budget-bar-current" style="height: 63%"></div><span class="budget-bar-label">Jun</span></div>
+            </div>
+        </article>
+
+        <article class="budget-card budget-categories-card">
+            <div class="budget-card-header">
+                <h3 class="budget-card-title">Budget Categories</h3>
+            </div>
+
+            <div class="budget-category-list">
+                <div class="budget-category-row">
+                    <div class="budget-category-meta"><span class="budget-category-name">Housing</span><span class="budget-category-value">$1,800 / $2,000</span></div>
+                    <div class="budget-progress-track"><div class="budget-progress-fill budget-color-blue" style="width: 90%"></div></div>
+                </div>
+                <div class="budget-category-row">
+                    <div class="budget-category-meta"><span class="budget-category-name">Food &amp; Dining</span><span class="budget-category-value">$920 / $1,200</span></div>
+                    <div class="budget-progress-track"><div class="budget-progress-fill budget-color-green" style="width: 77%"></div></div>
+                </div>
+                <div class="budget-category-row">
+                    <div class="budget-category-meta"><span class="budget-category-name">Transportation</span><span class="budget-category-value">$610 / $800</span></div>
+                    <div class="budget-progress-track"><div class="budget-progress-fill budget-color-orange" style="width: 76%"></div></div>
+                </div>
+                <div class="budget-category-row">
+                    <div class="budget-category-meta"><span class="budget-category-name">Entertainment</span><span class="budget-category-value">$380 / $600</span></div>
+                    <div class="budget-progress-track"><div class="budget-progress-fill budget-color-red" style="width: 63%"></div></div>
+                </div>
+                <div class="budget-category-row">
+                    <div class="budget-category-meta"><span class="budget-category-name">Other</span><span class="budget-category-value">$520 / $900</span></div>
+                    <div class="budget-progress-track"><div class="budget-progress-fill budget-color-purple" style="width: 58%"></div></div>
+                </div>
+            </div>
+        </article>
+    </section>
+</section>
+{% endblock %}
