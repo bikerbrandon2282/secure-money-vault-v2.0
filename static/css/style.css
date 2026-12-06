@@ -44,6 +44,9 @@ header h1 {
 }
 
 nav {
+  display: flex;
+  align-items: center;
+  padding: 0.6rem 1.5rem;   /* Adds breathing room from the edges */
   background: rgba(255, 255, 255, 0.78);
   border-bottom: 1px solid #dfe8f4;
   backdrop-filter: blur(8px);
@@ -73,7 +76,32 @@ nav a:focus-visible {
   background: #eaf1ff;
   color: #133ab0;
 }
-
+.nav-list {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    gap: 2.5rem;
+    margin: 0 0 0 35px;       /* Offsets the 35px icon width so links stay truly centered */
+    list-style: none;
+    padding: 0;
+}
+.nav-account {
+  margin-left: auto;        /* Pushes the icon all the way to the right in Flexbox */
+  
+}.account-icon-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../images/account-fa-icon.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 35px;
+    height: 35px;
+    padding: 6px;
+    border-radius: 50%;
+    transition: background-color 0.2s, color 0.2s;
+}
 /* Main container */
 main {
   width: min(100% - 1.5rem, 1100px);
