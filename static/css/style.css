@@ -85,10 +85,28 @@ nav a:focus-visible {
     list-style: none;
     padding: 0;
 }
+.nav-home {
+  margin-right: auto;        /* Pushes the home icon to the left in Flexbox */
+}
 .nav-account {
   margin-left: auto;        /* Pushes the icon all the way to the right in Flexbox */
   
-}.account-icon-link {
+}
+.home-icon-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../images/home-fa-icon.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 35px;
+    height: 35px;
+    padding: 6px;
+    border-radius: 50%;
+    transition: background-color 0.2s, color 0.2s;
+}
+.account-icon-link {
     display: flex;
     align-items: center;
     justify-content: center;

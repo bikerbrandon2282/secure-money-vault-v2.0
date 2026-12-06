@@ -38,13 +38,16 @@
     </head>
     <body>
         <header>
-            <a href="{% url 'home' %}">
+            <a href="{ home_url }">
                 <h1>Secure Money Vault</h1>
             </a>
         </header>
         {% if user.is_authenticated %}
             <nav>
-                <ul class="nav-list">
+                <div class="nav-home">
+                    <a href="{% url 'home' %}" title="Home" aria-label="Home" class="home-icon-link"></a>
+                </div>
+                    <ul class="nav-list">
                     <!-- A few links have the hidden attribute as this is a page not implemented yet however will be in future-->
                     <li><a href="{% url 'budget_overview' %}">Budget Overview</a></li>
                     <li><a href="{% url 'transactions' %}">Transactions</a></li>
