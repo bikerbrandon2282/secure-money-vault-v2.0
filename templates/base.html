@@ -38,34 +38,43 @@
     </head>
     <body>
         <header>
-            <a href="{ home_url }">
+            <a href="{{ home_url }}">
                 <h1>Secure Money Vault</h1>
             </a>
         </header>
         {% if user.is_authenticated %}
-            <nav>
-                <div class="nav-home">
-                    <a href="{% url 'home' %}" title="Home" aria-label="Home" class="home-icon-link"></a>
-                </div>
-                    <ul class="nav-list">
-                    <!-- A few links have the hidden attribute as this is a page not implemented yet however will be in future-->
-                    <li><a href="{% url 'budget_overview' %}">Budget Overview</a></li>
-                    <li><a href="{% url 'transactions' %}">Transactions</a></li>
-                    <li hidden><a href="{% url 'reports' %}">Reports</a></li>
-                    <li><a href="{% url 'account_logout' %}">Logout</a></li>
-                    <li><a href="{% url 'checkout' %}">Donate</a></li>
-                </ul>
-                <div class="nav-account">
-                    <a href="{% url 'account' %}" title="Account" aria-label="Account" class="account-icon-link"></a>
+            <nav class="navbar navbar-expand-sm navbar-light">
+                <div class="container-fluid justify-items-center">
+                    <div class="nav-home navbar-brand d-flex align-items-center">
+                        <a href="{% url 'home' %}" title="Home" aria-label="Home" class="home-icon-link"></a>
+                    </div>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="mainNavbar">
+                        <ul class="nav-list navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-4 text-center">
+                            <!-- A few links have the hidden attribute as this is a page not implemented yet however will be in future-->
+                            <li class="nav-item"><a href="{% url 'budget_overview' %}" class="nav-link">Budget Overview</a></li>
+                            <li class="nav-item"><a href="{% url 'transactions' %}" class="nav-link">Transactions</a></li>
+                            <li class="nav-item" hidden><a href="{% url 'reports' %}" class="nav-link">Reports</a></li>
+                            <li class="nav-item"><a href="{% url 'account_logout' %}" class="nav-link">Logout</a></li>
+                            <li class="nav-item"><a href="{% url 'checkout' %}" class="nav-link">Donate</a></li>
+                        </ul>
+                    </div>
+                    <div class="nav-account d-flex align-items-center gap-2 order-lg-last">
+                        <a href="{% url 'account' %}" title="Account" aria-label="Account" class="account-icon-link"></a>
+                    </div>
                 </div>
             </nav>
         {% else %}
             <nav>
-                <ul class="nav-list">
+                <div class="collapse navbar-collapse">
+                    <ul class="nav-list ">
                     <li><a href="{% url 'account_login' %}">Login</a></li>
                     <li><a href="{% url 'account_signup' %}">Sign Up</a></li>
                     <li><a href="{% url 'checkout' %}">Donate</a></li>
                 </ul>
+                </div>
             </nav>
         {% endif %}
         {% if messages %}
