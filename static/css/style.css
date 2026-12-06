@@ -166,6 +166,213 @@ main p {
     border-bottom: 1px solid #ddd;
 }
 
+/* Budget overview */
+.budget-overview {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.budget-heading h2 {
+  margin-bottom: 0.4rem;
+}
+
+.budget-heading p {
+  margin: 0;
+}
+
+.budget-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.budget-card {
+  min-width: 0;
+  padding: 1.35rem;
+  border: 1px solid #dfe8f4;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 10px 24px rgba(18, 32, 51, 0.06);
+}
+
+.budget-summary-card {
+  background: linear-gradient(180deg, #fff, #f7faff);
+}
+
+.budget-label {
+  margin: 0;
+  color: #53657b;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.budget-amount-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.budget-amount {
+  color: #163a69;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  font-weight: 800;
+}
+
+.budget-trend {
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.budget-trend-good {
+  color: #21804a;
+}
+
+.budget-trend-warning {
+  color: #a8650c;
+}
+
+.budget-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.budget-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.budget-card-title {
+  margin: 0;
+  color: #163a69;
+  font-size: 1.1rem;
+}
+
+.budget-period-select {
+  width: auto;
+  max-width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #dfe8f4;
+  border-radius: 10px;
+  background: #fff;
+  color: #122033;
+  font-size: 0.85rem;
+}
+
+.budget-period-select:focus-visible {
+  outline: 3px solid rgba(29, 78, 216, 0.2);
+  border-color: #1d4ed8;
+}
+
+.budget-chart {
+  height: 245px;
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  padding: 1.25rem 0.75rem 1.75rem;
+  border-bottom: 1px solid #dfe8f4;
+  border-radius: 12px 12px 0 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 48px,
+    #eaf1ff 49px
+  );
+}
+
+.budget-bar-column {
+  position: relative;
+  height: 100%;
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.budget-bar {
+  width: 58%;
+  min-width: 14px;
+  max-width: 44px;
+  border-radius: 7px 7px 0 0;
+  background: #a9bfdc;
+}
+
+.budget-bar-current {
+  background: linear-gradient(180deg, #1d4ed8, #163a69);
+}
+
+.budget-bar-label {
+  position: absolute;
+  bottom: -1.5rem;
+  color: #53657b;
+  font-size: 0.75rem;
+}
+
+.budget-category-list {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.budget-category-row {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.budget-category-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  color: #122033;
+  font-size: 0.85rem;
+}
+
+.budget-category-name {
+  font-weight: 700;
+}
+
+.budget-category-value {
+  color: #53657b;
+  white-space: nowrap;
+}
+
+.budget-progress-track {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #eaf1ff;
+}
+
+.budget-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.budget-color-blue {
+  background: #1d4ed8;
+}
+
+.budget-color-green {
+  background: #21804a;
+}
+
+.budget-color-orange {
+  background: #d38b22;
+}
+
+.budget-color-red {
+  background: #c44f5d;
+}
+
+.budget-color-purple {
+  background: #7882a8;
+}
+
 label {
   display: block;
   margin-bottom: 0.45rem;
@@ -245,6 +452,22 @@ footer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .budget-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .budget-content {
+    grid-template-columns: 1fr;
+  }
+
+  .budget-chart {
+    gap: 0.6rem;
+  }
+
+  .budget-card {
+    padding: 1.1rem;
+  }
 }
 
 @media (max-width: 560px) {
@@ -254,5 +477,9 @@ footer {
 
   main {
     padding: 1.2rem 1rem;
+  }
+
+  .budget-category-meta {
+    font-size: 0.78rem;
   }
 }
