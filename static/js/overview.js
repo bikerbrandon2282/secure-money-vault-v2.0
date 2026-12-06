@@ -1,0 +1,3 @@
+/* javascript that only pertains to the Budget Overview page
+    This file is for the budget overview functionality.
+*/
